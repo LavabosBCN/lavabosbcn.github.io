@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lavabos BCN</title>
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚻 Lavabos públicos BCN</h1>
+    <div class="filtros">
+      <label><input type="checkbox" id="f-libre"> Acceso libre</label>
+      <label><input type="checkbox" id="f-gratis"> Gratuito</label>
+      <label><input type="checkbox" id="f-accesible"> Accesible</label>
+      <label><input type="checkbox" id="f-cambiador"> Cambiador</label>
+      <label><input type="checkbox" id="f-abierto"> Abierto ahora</label>
+    </div>
+  </header>
+  <div id="mapa"></div>
+  <section id="lista-wrap">
+    <button id="btn-ubicacion">📍 Cerca de mí</button>
+    <ul id="lista"></ul>
+    <p class="pie">Proyecto ciudadano sin ánimo de lucro, no oficial. Datos colaborativos, pueden contener errores. Datos: Ajuntament de Barcelona (Open Data BCN, CC BY 4.0) y © colaboradores de OpenStreetMap (ODbL). Mapa: OpenFreeMap, © OpenMapTiles.</p>
+  </section>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

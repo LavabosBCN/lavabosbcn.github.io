@@ -1,0 +1,135 @@
+﻿id,nombre,lat,lon,direccion,distrito,barrio,horario,horario_texto,precio,accesible,cambiador,acceso_libre,tipo,estado,fuente,notas,motivo
+1,Lavabo (sin nombre en OSM),41.383457,2.166457,,,,,,,si,no,no,,por_verificar,OpenStreetMap node/7296709882,Wc on et pots netejar la copa,solo clientes
+2,Lavabo (sin nombre en OSM),41.363518,2.165666,,,,,,De pago,parcial,si,no,,por_verificar,OpenStreetMap node/2246376632,,solo clientes
+3,Lavabo (sin nombre en OSM),41.399835,2.212213,,,,,,Gratis,si,,no,,por_verificar,OpenStreetMap way/924744119,,solo clientes
+4,Lavabo (sin nombre en OSM),41.371125,2.150591,,,,,,Gratis,si,,dudoso,,por_verificar,OpenStreetMap node/2850672884,Vinculats als aparcaments de B:SM,sin datos de acceso
+5,Lavabo – 2theloo,41.385777,2.169194,,,,,,1 EUR,,,dudoso,,por_verificar,OpenStreetMap node/4856443123,,sin datos de acceso
+6,Lavabo (sin nombre en OSM),41.410021,2.217842,,,,,,Gratis,si,si,dudoso,,por_verificar,OpenStreetMap node/9019920984,Planta 1,sin datos de acceso
+7,Lavabo (sin nombre en OSM),41.380891,2.161280,,,,,,,parcial,no,no,,por_verificar,OpenStreetMap node/9865550532,,solo clientes
+8,Lavabo (sin nombre en OSM),41.369216,2.165639,,,,,,,,,no,,por_verificar,OpenStreetMap node/9945215123,,solo clientes
+9,Lavabo (sin nombre en OSM),41.368654,2.147441,,,,,,,parcial,,dudoso,,por_verificar,OpenStreetMap node/1457528585,,sin datos de acceso
+10,Lavabo (sin nombre en OSM),41.385641,2.184461,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/4191907193,,sin datos de acceso
+11,Lavabo – CC Las Arenas,41.376120,2.148993,,,,,,Gratis,si,,dudoso,Centro comercial,por_verificar,OpenStreetMap node/4551543971,,sin datos de acceso
+12,Lavabo (sin nombre en OSM),41.403288,2.174260,,,,,,Gratis,si,,dudoso,,por_verificar,OpenStreetMap node/4806446950,Planta -1,sin datos de acceso
+13,Lavabo – Mercadona,41.406608,2.181611,,,,L-S 09:15-21:15,Mo-Sa 09:15-21:15,Gratis,si,,dudoso,Comercio,por_verificar,OpenStreetMap node/5552708122,,sin datos de acceso
+14,Lavabo (sin nombre en OSM),41.385359,2.184144,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/10676171482,,sin datos de acceso
+15,Lavabo (sin nombre en OSM),41.419672,2.200763,,,,,,,,,dudoso,,por_verificar,OpenStreetMap relation/16519363,Planta 0,sin datos de acceso
+16,Lavabo (sin nombre en OSM),41.368829,2.146423,,,,,,,si,si,dudoso,,por_verificar,OpenStreetMap node/1457528586,,sin datos de acceso
+17,Lavabo (sin nombre en OSM),41.368928,2.149517,,,,,,Gratis,no,,dudoso,,por_verificar,OpenStreetMap node/1457528589,,sin datos de acceso
+18,Lavabo (sin nombre en OSM),41.368942,2.147429,,,,,,,si,si,dudoso,,por_verificar,OpenStreetMap node/1457528590,,sin datos de acceso
+19,Lavabo (sin nombre en OSM),41.409221,2.226260,,,,,,,si,,dudoso,,por_verificar,OpenStreetMap way/1554342267,,sin datos de acceso
+20,Lavabo (sin nombre en OSM),41.371000,2.172376,,,,,,Gratis,,,no,,por_verificar,OpenStreetMap node/3749379713,,solo clientes
+21,Lavabo (sin nombre en OSM),41.383815,2.176196,,,,,,1 €,si,,dudoso,,por_verificar,OpenStreetMap node/4762566527,,sin datos de acceso
+22,Lavabo (sin nombre en OSM),41.389862,2.135566,,,,,,De pago,si,,dudoso,,por_verificar,OpenStreetMap node/4769552323,Planta 1,sin datos de acceso
+23,Lavabo (sin nombre en OSM),41.366038,2.152088,,,,,,Gratis,si,,dudoso,,por_verificar,OpenStreetMap node/4861354124,,sin datos de acceso
+24,Lavabo (sin nombre en OSM),41.386323,2.178825,,,,,,De pago,si,,dudoso,,por_verificar,OpenStreetMap node/5726217966,free with receipt,sin datos de acceso
+25,Lavabo (sin nombre en OSM),41.367845,2.153599,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/6241175832,Planta 0,sin datos de acceso
+26,Lavabo (sin nombre en OSM),41.414966,2.156994,,,,,,,,,no,,por_verificar,OpenStreetMap node/11136628842,,solo clientes
+27,Lavabo (sin nombre en OSM),41.394430,2.146578,,,,,,,,si,dudoso,,por_verificar,OpenStreetMap node/11280104526,,sin datos de acceso
+28,Lavabo (sin nombre en OSM),41.379159,2.141221,,,,,,Gratis,,,no,,por_verificar,OpenStreetMap node/12092262571,Planta 0,solo clientes
+29,Lavabo (sin nombre en OSM),41.368838,2.153540,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap way/666599329,,sin datos de acceso
+30,Lavabo (sin nombre en OSM),41.368774,2.149100,,,,,,,no,si,dudoso,,por_verificar,OpenStreetMap node/1456826129,,sin datos de acceso
+31,Lavabo (sin nombre en OSM),41.368552,2.148083,,,,,,,no,si,dudoso,,por_verificar,OpenStreetMap node/1457528583,,sin datos de acceso
+32,Lavabo – CC Las Arenas,41.376522,2.149609,,,,,,Gratis,,,dudoso,Centro comercial,por_verificar,OpenStreetMap node/2464737321,,sin datos de acceso
+33,Lavabo – Mediamarkt,41.387311,2.171946,,,,,,,,,dudoso,Comercio,por_verificar,OpenStreetMap node/4838801424,,sin datos de acceso
+34,Lavabo (sin nombre en OSM),41.390767,2.168715,,,,,,Gratis,si,,dudoso,,por_verificar,OpenStreetMap node/5385230422,,sin datos de acceso
+35,Lavabo (sin nombre en OSM),41.361999,2.160513,,,,,,,,si,no,,por_verificar,OpenStreetMap node/8690846049,,solo clientes
+36,Lavabo (sin nombre en OSM),41.404745,2.190669,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/9431243824,Planta -1,sin datos de acceso
+37,Lavabo (sin nombre en OSM),41.386128,2.201257,,,,,,,si,,no,,por_verificar,OpenStreetMap node/10870493550,,solo clientes
+38,Lavabo (sin nombre en OSM),41.436163,2.182849,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11146333206,,sin datos de acceso
+39,Lavabo (sin nombre en OSM),41.381550,2.171243,,,,,,De pago,si,,dudoso,,por_verificar,OpenStreetMap node/11381071269,,sin datos de acceso
+40,Lavabo (sin nombre en OSM),41.378886,2.139447,,,,,,De pago,si,,dudoso,,por_verificar,OpenStreetMap node/12195612667,,sin datos de acceso
+41,Lavabo (sin nombre en OSM),41.386928,2.165202,,,,,,De pago,no,,dudoso,,por_verificar,OpenStreetMap node/12365165045,,sin datos de acceso
+42,Lavabo (sin nombre en OSM),41.435457,2.181329,,,,,,Gratis,si,,dudoso,,por_verificar,OpenStreetMap node/12669683001,,sin datos de acceso
+43,Lavabo (sin nombre en OSM),41.428474,2.190663,"Carrer Gran de Sant Andreu, 28",,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12991879201,,sin datos de acceso
+44,Lavabo (sin nombre en OSM),41.416311,2.171446,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13058310411,,sin datos de acceso
+45,Lavabo (sin nombre en OSM),41.405767,2.182129,"Carrer de Cartagena, 194",,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13317269303,,sin datos de acceso
+46,Lavabo (sin nombre en OSM),41.391740,2.184497,"Carrer de Nàpols, 22",,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13521974101,,sin datos de acceso
+47,Lavabo (sin nombre en OSM),41.413521,2.150165,,,,,,Gratis,no,,dudoso,,por_verificar,OpenStreetMap node/13674176778,,sin datos de acceso
+48,Lavabo (sin nombre en OSM),41.394432,2.165968,"Carrer de València, 302",,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14292726701,,sin datos de acceso
+49,Lavabo (sin nombre en OSM),41.382198,2.141269,"Carrer de Nicaragua, 29",,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14306427901,,sin datos de acceso
+50,Lavabo (sin nombre en OSM),41.440928,2.171660,,,,,,,,,dudoso,,por_verificar,OpenStreetMap way/151407864,,sin datos de acceso
+51,Lavabo (sin nombre en OSM),41.368326,2.152557,,,,,,,,,dudoso,,por_verificar,OpenStreetMap way/666599303,,sin datos de acceso
+52,Lavabo (sin nombre en OSM),41.368983,2.154291,,,,,,,,,dudoso,,por_verificar,OpenStreetMap way/666599305,,sin datos de acceso
+53,Lavabo (sin nombre en OSM),41.368024,2.153157,,,,,,,,,dudoso,,por_verificar,OpenStreetMap way/666599325,,sin datos de acceso
+54,Lavabo (sin nombre en OSM),41.410100,2.143600,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/708459262,,sin datos de acceso
+55,Lavabo (sin nombre en OSM),41.385397,2.187225,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/1792088947,,sin datos de acceso
+56,Lavabo (sin nombre en OSM),41.386312,2.191352,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/1793491014,,sin datos de acceso
+57,Lavabo (sin nombre en OSM),41.385221,2.190058,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/1794936028,,sin datos de acceso
+58,Lavabo (sin nombre en OSM),41.413287,2.131244,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/2484274479,,sin datos de acceso
+59,Lavabo (sin nombre en OSM),41.371815,2.152461,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2850658471,Vinculats als aparcaments de B:SM,sin datos de acceso
+60,Lavabo (sin nombre en OSM),41.403753,2.174984,,,,,,,si,,dudoso,,por_verificar,OpenStreetMap node/3350092767,,sin datos de acceso
+61,Lavabo (sin nombre en OSM),41.415474,2.154934,,,,,,,si,,dudoso,,por_verificar,OpenStreetMap node/3921855845,,sin datos de acceso
+62,Lavabo (sin nombre en OSM),41.374920,2.183279,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap node/4866309721,,sin datos de acceso
+63,Lavabo (sin nombre en OSM),41.390070,2.136195,,,,,,,si,,dudoso,,por_verificar,OpenStreetMap node/4868214933,,sin datos de acceso
+64,Lavabo (sin nombre en OSM),41.405114,2.193179,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/5055818021,,sin datos de acceso
+65,Lavabo (sin nombre en OSM),41.368205,2.153383,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/6241175834,Planta 0,sin datos de acceso
+66,Keik,41.394090,2.134525,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/6511796283,,sin datos de acceso
+67,Lavabo (sin nombre en OSM),41.365698,2.153863,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/7124793085,,sin datos de acceso
+68,Lavabo (sin nombre en OSM),41.375227,2.183470,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/9429053219,Planta 1,sin datos de acceso
+69,Lavabo (sin nombre en OSM),41.388047,2.191125,,,,,,,,,no,,por_verificar,OpenStreetMap node/10221745627,,solo clientes
+70,Lavabo – Casa del Llibre,41.392924,2.164509,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/10775126605,,sin datos de acceso
+71,Lavabo (sin nombre en OSM),41.368300,2.153183,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/10846389699,,sin datos de acceso
+72,Lavabo (sin nombre en OSM),41.383383,2.145105,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/10896058319,,sin datos de acceso
+73,Lavabo (sin nombre en OSM),41.394911,2.140550,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11218039785,,sin datos de acceso
+74,Lavabo (sin nombre en OSM),41.380623,2.188904,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap node/11350481469,,sin datos de acceso
+75,Lavabo (sin nombre en OSM),41.400065,2.120754,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap node/11445904269,,sin datos de acceso
+76,Lavabo (sin nombre en OSM),41.379699,2.139016,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap node/11581546269,,sin datos de acceso
+77,Lavabo (sin nombre en OSM),41.388544,2.112593,,,,,,Gratis,,,dudoso,,por_verificar,OpenStreetMap node/12038444569,,sin datos de acceso
+78,Lavabo (sin nombre en OSM),41.405687,2.187277,,,,,,,,,no,,por_verificar,OpenStreetMap node/12488009284,,solo clientes
+79,Lavabo (sin nombre en OSM),41.392389,2.122753,,,,,,De pago,,,dudoso,,por_verificar,OpenStreetMap node/12679862901,,sin datos de acceso
+80,Lavabo (sin nombre en OSM),41.398417,2.124561,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13003748101,,sin datos de acceso
+81,Lavabo (sin nombre en OSM),41.416417,2.171256,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13058310443,,sin datos de acceso
+82,Lavabo (sin nombre en OSM),10.103893,-64.682380,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14091904204,,sin datos de acceso
+83,Lavabo (sin nombre en OSM),41.375882,2.148514,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/1719727430,,sin datos de acceso
+84,Lavabo (sin nombre en OSM),41.352672,2.154033,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2239776724,,sin datos de acceso
+85,Lavabo (sin nombre en OSM),41.395259,2.201977,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2262682194,,sin datos de acceso
+86,Lavabo (sin nombre en OSM),41.383163,2.121469,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2262749098,,sin datos de acceso
+87,Lavabo (sin nombre en OSM),41.365847,2.155486,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2560389388,,sin datos de acceso
+88,Lavabo (sin nombre en OSM),41.399537,2.110604,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/2636927610,,sin datos de acceso
+89,Lavabo (sin nombre en OSM),41.363567,2.173430,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/4717072590,,sin datos de acceso
+90,Lavabo (sin nombre en OSM),41.389144,2.133979,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/4769494223,,sin datos de acceso
+91,Lavabo (sin nombre en OSM),41.421766,2.120509,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/4826947380,,sin datos de acceso
+92,Lavabo (sin nombre en OSM),41.406740,2.199510,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/5125419922,,sin datos de acceso
+93,Lavabo (sin nombre en OSM),41.411674,2.174645,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/5238211521,,sin datos de acceso
+94,Lavabo (sin nombre en OSM),41.442455,2.198347,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/5851809960,,sin datos de acceso
+95,Lavabo (sin nombre en OSM),41.416305,2.172071,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/6971098285,,sin datos de acceso
+96,Lavabo (sin nombre en OSM),41.410086,2.226726,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/8788260318,,sin datos de acceso
+97,Lavabo (sin nombre en OSM),41.427458,2.187937,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/9502330717,,sin datos de acceso
+98,Lavabo (sin nombre en OSM),41.395963,2.168367,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/9602469817,,sin datos de acceso
+99,Lavabo (sin nombre en OSM),41.425235,2.119898,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/9936987217,,sin datos de acceso
+100,Lavabo (sin nombre en OSM),41.358329,2.145809,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/10137449318,,sin datos de acceso
+101,Lavabo (sin nombre en OSM),41.422495,2.185440,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/10692622411,,sin datos de acceso
+102,Lavabo (sin nombre en OSM),41.415597,2.157592,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11136628806,,sin datos de acceso
+103,Lavabo (sin nombre en OSM),41.396266,2.168351,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11380936969,,sin datos de acceso
+104,Lavabo (sin nombre en OSM),41.434201,2.188392,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11431794471,,sin datos de acceso
+105,Lavabo (sin nombre en OSM),41.416567,2.198603,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11431919670,,sin datos de acceso
+106,Lavabo (sin nombre en OSM),41.433006,2.176207,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11435108989,,sin datos de acceso
+107,Lavabo (sin nombre en OSM),41.375625,2.176023,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11678892573,,sin datos de acceso
+108,Lavabo (sin nombre en OSM),41.362132,2.145347,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11735002270,,sin datos de acceso
+109,Lavabo (sin nombre en OSM),41.441831,2.164354,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11811194216,,sin datos de acceso
+110,Lavabo (sin nombre en OSM),41.408461,2.225766,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/11983572311,,sin datos de acceso
+111,Lavabo (sin nombre en OSM),41.368244,2.187152,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12041423933,,sin datos de acceso
+112,Lavabo (sin nombre en OSM),41.378965,2.147761,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12076473869,,sin datos de acceso
+113,Lavabo (sin nombre en OSM),41.416970,2.173424,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12183522701,,sin datos de acceso
+114,Lavabo (sin nombre en OSM),41.452669,2.187657,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12317951401,,sin datos de acceso
+115,Lavabo (sin nombre en OSM),41.391144,2.197913,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12390422401,,sin datos de acceso
+116,Lavabo (sin nombre en OSM),41.385452,2.146257,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12458634102,,sin datos de acceso
+117,Lavabo (sin nombre en OSM),41.434137,2.179093,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12465003701,,sin datos de acceso
+118,Lavabo (sin nombre en OSM),41.432390,2.146882,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12679683401,,sin datos de acceso
+119,Lavabo (sin nombre en OSM),41.410781,2.154493,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12785426701,,sin datos de acceso
+120,Lavabo (sin nombre en OSM),41.403271,2.184722,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/12844635201,,sin datos de acceso
+121,Lavabo (sin nombre en OSM),41.414284,2.195373,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13147393901,,sin datos de acceso
+122,Lavabo (sin nombre en OSM),41.387319,2.178514,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13522001501,,sin datos de acceso
+123,Lavabo (sin nombre en OSM),41.451006,2.193566,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13619695601,,sin datos de acceso
+124,Lavabo (sin nombre en OSM),41.381573,2.163775,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13722577802,,sin datos de acceso
+125,Lavabo (sin nombre en OSM),41.377928,2.163022,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13722603601,,sin datos de acceso
+126,Lavabo (sin nombre en OSM),41.367117,2.167650,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13766384810,,sin datos de acceso
+127,Lavabo (sin nombre en OSM),41.412200,2.175216,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13808054301,,sin datos de acceso
+128,Lavabo (sin nombre en OSM),41.412391,2.174347,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13808120402,,sin datos de acceso
+129,Lavabo (sin nombre en OSM),41.412940,2.174708,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/13808127601,,sin datos de acceso
+130,Lavabo (sin nombre en OSM),41.384140,2.168662,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14311876501,,sin datos de acceso
+131,Lavabo (sin nombre en OSM),41.406729,2.203991,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14344422701,,sin datos de acceso
+132,Lavabo (sin nombre en OSM),41.412081,2.213565,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14351319401,,sin datos de acceso
+133,Lavabo (sin nombre en OSM),41.437267,2.205930,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14358305702,,sin datos de acceso
+134,Lavabo (sin nombre en OSM),41.405791,2.190960,,,,,,,,,dudoso,,por_verificar,OpenStreetMap node/14481790701,,sin datos de acceso
